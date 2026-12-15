@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>RevitEnhance | Email signature</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+    /* Page chrome only. The signature itself is in the <template> below and uses inline styles. */
+    :root {
+        --surface-100: #f7f6f3;
+        --surface-200: #ffffff;
+        --surface-300: #eceae5;
+        --ink: #1c1e21;
+        --ink-muted: #5c5f64;
+        --line: #dcd9d2;
+        --line-strong: #8a8d91;
+        --accent: #e2592b;
+        --accent-hover: #c94a1f;
+        --on-accent: #1c1e21;
+        --success: #2f7d4f;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: "Inter Tight", "Inter", system-ui, sans-serif;
+        font-size: 16px;
+        line-height: 26px;
+        background: var(--surface-100);
+        color: var(--ink);
+        padding: 64px 24px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .lede { color: var(--ink-muted); margin-bottom: 32px; }
+    .card {
+        background: var(--surface-200);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 32px;
+        margin-bottom: 24px;
+    }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 64px; }
+    .button {
+        font-family: inherit; font-size: 13px; line-height: 16px; font-weight: 500; letter-spacing: 0.2px;
+        background: var(--accent); color: var(--on-accent);
+        border: 0; border-radius: 2px; padding: 12px 24px; cursor: pointer;
+    }
+    .button:hover { background: var(--accent-hover); }
+    .status { font-size: 14px; line-height: 20px; color: var(--success); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    h2 { font-size: 19px; line-height: 26px; font-weight: 600; margin-bottom: 8px; }
+    ol { padding-left: 20px; color: var(--ink-muted); margin-bottom: 24px; }
+    li { margin-bottom: 4px; }
+    li strong { color: var(--ink); font-weight: 500; }
+    code {
+        font-family: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+        font-size: 14px; background: var(--surface-300); border-radius: 2px; padding: 1px 4px;
+    }
+</style>
+</head>
+<body>
+<div class="wrap">
+    <h1>Email signature</h1>
+    <p class="lede">Copy it, then paste it into your mail app's signature editor.</p>
+
+    <div class="card" id="preview"></div>
+
+    <div class="actions">
+        <button class="button" id="copy">Copy signature</button>
+        <span class="status" id="status" role="status" aria-live="polite"></span>
+    </div>
+
+    <h2>Outlook (new and web)</h2>
+    <ol>
+        <li><strong>Settings</strong> → <strong>Accounts</strong> → <strong>Signatures</strong></li>
+        <li>Create a new signature and paste with <code>Ctrl+V</code>.</li>
+        <li>Set it as the default for new messages and replies.</li>
+    </ol>
+
+    <h2>Outlook classic</h2>
+    <ol>
+        <li><strong>File</strong> → <strong>Options</strong> → <strong>Mail</strong> → <strong>Signatures…</strong></li>
+        <li>Click <strong>New</strong>, then paste into the edit box.</li>
+    </ol>
+
+    <h2>Gmail</h2>
+    <ol>
+        <li><strong>Settings</strong> → <strong>See all settings</strong> → <strong>General</strong> → <strong>Signature</strong></li>
+        <li>Create a new signature, paste, then <strong>Save changes</strong> at the bottom of the page.</li>
+    </ol>
+</div>
+
+<!--
+    The signature. Edit the name, role and links here.
+    Email-safe on purpose: tables, inline styles, a PNG logo on an absolute URL
+    (SVG and web fonts don't render in Outlook or Gmail), Arial as the fallback for Inter Tight.
+-->
+<template id="signature">
+<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;">
+    <tr>
+        <td valign="top" style="padding:0 16px 0 0;">
+            <a href="https://rvtenhance.dev" style="text-decoration:none;"><img src="https://rvtenhance.dev/email/revitenhance-icon.png" width="56" height="56" alt="RevitEnhance" style="display:block;width:56px;height:56px;border:0;outline:none;"></a>
+        </td>
+        <td valign="top" style="padding:0 0 0 16px;border-left:1px solid #dcd9d2;font-family:'Inter Tight',Arial,Helvetica,sans-serif;">
+            <div style="font-size:16px;line-height:22px;font-weight:600;color:#1c1e21;">Mátyás Csanády</div>
+            <div style="font-size:14px;line-height:20px;color:#5c5f64;">Revit API developer · RevitEnhance</div>
+            <div style="font-size:14px;line-height:20px;padding-top:8px;color:#8a8d91;"><a href="mailto:contact@rvtenhance.dev" style="color:#b8431a;text-decoration:none;">contact@rvtenhance.dev</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://rvtenhance.dev" style="color:#b8431a;text-decoration:none;">rvtenhance.dev</a></div>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="padding:16px 0 0 0;">
+            <table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">
+                <tr>
+                    <td width="120" height="4" bgcolor="#1c1e21" style="width:120px;height:4px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>
+                    <td width="6" height="4" style="width:6px;font-size:0;line-height:0;">&nbsp;</td>
+                    <td width="28" height="4" bgcolor="#e2592b" style="width:28px;height:4px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>
+                    <td width="6" height="4" style="width:6px;font-size:0;line-height:0;">&nbsp;</td>
+                    <td width="48" height="4" bgcolor="#8a8d91" style="width:48px;height:4px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>
+                    <td width="6" height="4" style="width:6px;font-size:0;line-height:0;">&nbsp;</td>
+                    <td width="72" height="4" bgcolor="#5c5f64" style="width:72px;height:4px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</template>
+
+<script>
+(function () {
+    var html = document.getElementById('signature').innerHTML.trim();
+    var preview = document.getElementById('preview');
+    var status = document.getElementById('status');
+
+    preview.innerHTML = html;
+    // Before the site is deployed the hosted logo 404s; show the local copy in the preview only.
+    var img = preview.querySelector('img');
+    img.addEventListener('error', function () { img.src = 'revitenhance-icon.png'; }, { once: true });
+
+    function legacyCopy() {
+        var range = document.createRange();
+        var holder = document.createElement('div');
+        holder.innerHTML = html;
+        holder.style.position = 'fixed';
+        holder.style.left = '-9999px';
+        document.body.appendChild(holder);
+        range.selectNodeContents(holder);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        var ok = document.execCommand('copy');
+        sel.removeAllRanges();
+        holder.remove();
+        return ok;
+    }
+
+    document.getElementById('copy').addEventListener('click', function () {
+        var done = function () { status.textContent = 'Copied. Paste it into your signature editor.'; };
+        var text = preview.innerText.replace(/\n{2,}/g, '\n').trim();
+        if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+            navigator.clipboard.write([new ClipboardItem({
+                'text/html': new Blob([html], { type: 'text/html' }),
+                'text/plain': new Blob([text], { type: 'text/plain' })
+            })]).then(done, function () { if (legacyCopy()) done(); });
+        } else if (legacyCopy()) {
+            done();
+        }
+    });
+})();
+</script>
+</body>
+</html>
